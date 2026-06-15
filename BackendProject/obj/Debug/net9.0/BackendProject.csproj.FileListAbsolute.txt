@@ -177,3 +177,5 @@ d:\Uni_project\BackendProject\obj\Debug\net9.0\BackendProject.xml
 d:\Uni_project\BackendProject\obj\Debug\net9.0\BackendProject.pdb
 d:\Uni_project\BackendProject\obj\Debug\net9.0\BackendProject.genruntimeconfig.cache
 d:\Uni_project\BackendProject\obj\Debug\net9.0\ref\BackendProject.dll
+D:\Uni_project\BackendProject\obj\Debug\net9.0\BackendProject.sourcelink.json
+D:\Uni_project\BackendProject\bin\Debug\net9.0\launchSettings.json

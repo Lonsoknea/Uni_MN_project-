@@ -1,0 +1,185 @@
+2026-06-16 00:05:48.000 +07:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
+2026-06-16 00:05:48.107 +07:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5000: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-06-16 00:06:26.412 +07:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
+2026-06-16 00:06:31.289 +07:00 [INF] HTTP GET /swagger responded 301 in 10ms. User=null
+2026-06-16 00:06:31.345 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 41ms. User=null
+2026-06-16 00:07:49.099 +07:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
+2026-06-16 00:07:49.189 +07:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://127.0.0.1:5001: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-06-16 00:08:25.305 +07:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
+2026-06-16 00:08:28.966 +07:00 [INF] HTTP GET /swagger responded 301 in 76ms. User=null
+2026-06-16 00:08:29.848 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 102ms. User=null
+2026-06-16 00:08:29.963 +07:00 [INF] HTTP GET /swagger/swagger-ui.css responded 200 in 38ms. User=null
+2026-06-16 00:08:29.975 +07:00 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 50ms. User=null
+2026-06-16 00:08:29.976 +07:00 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 52ms. User=null
+2026-06-16 00:08:30.422 +07:00 [INF] HTTP GET /swagger/favicon-32x32.png responded 200 in 0ms. User=null
+2026-06-16 00:08:30.626 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 277ms. User=null
+2026-06-16 00:08:34.508 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:08:35.029 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 15ms. User=null
+2026-06-16 00:09:14.981 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:09:15.533 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 8ms. User=null
+2026-06-16 00:09:37.256 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:09:37.510 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 8ms. User=null
+2026-06-16 00:09:54.345 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:09:54.568 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 3ms. User=null
+2026-06-16 00:10:10.367 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:10:10.608 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 15ms. User=null
+2026-06-16 00:10:42.728 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:10:42.968 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 6ms. User=null
+2026-06-16 00:10:58.811 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:10:59.014 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 4ms. User=null
+2026-06-16 00:11:31.304 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:11:31.567 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 4ms. User=null
+2026-06-16 00:11:46.647 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 1ms. User=null
+2026-06-16 00:11:46.871 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 3ms. User=null
+2026-06-16 00:12:10.509 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:12:10.694 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 4ms. User=null
+2026-06-16 00:12:28.877 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:12:29.018 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 1ms. User=null
+2026-06-16 00:12:48.187 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:12:48.401 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 5ms. User=null
+2026-06-16 00:13:05.806 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:13:06.032 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 3ms. User=null
+2026-06-16 00:13:29.981 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:13:30.166 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 3ms. User=null
+2026-06-16 00:13:47.395 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:13:47.580 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 4ms. User=null
+2026-06-16 00:14:07.827 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:14:08.063 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 4ms. User=null
+2026-06-16 00:14:32.988 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:14:33.175 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 3ms. User=null
+2026-06-16 00:14:51.599 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:14:51.758 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 2ms. User=null
+2026-06-16 00:15:14.233 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:15:14.423 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 3ms. User=null
+2026-06-16 00:15:32.922 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:15:33.077 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 3ms. User=null
+2026-06-16 00:16:03.574 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:16:03.752 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 1ms. User=null
+2026-06-16 00:16:26.403 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:16:26.645 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 3ms. User=null
+2026-06-16 00:16:47.967 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:16:48.137 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 2ms. User=null
+2026-06-16 00:17:10.823 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:17:11.003 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 2ms. User=null
+2026-06-16 00:17:39.831 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:20:23.724 +07:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
+2026-06-16 00:21:18.124 +07:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
+2026-06-16 00:21:18.207 +07:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://127.0.0.1:5001: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-06-16 00:25:50.691 +07:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
+2026-06-16 00:25:50.770 +07:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://127.0.0.1:5001: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-06-16 00:27:06.951 +07:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
+2026-06-16 00:27:22.964 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 99ms. User=null
+2026-06-16 00:27:23.434 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 216ms. User=null
+2026-06-16 00:27:33.479 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 2ms. User=null
+2026-06-16 00:27:33.683 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 9ms. User=null
+2026-06-16 00:27:54.393 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:27:54.522 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 7ms. User=null
+2026-06-16 00:29:25.500 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:29:25.641 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 5ms. User=null
+2026-06-16 00:29:39.217 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 0ms. User=null
+2026-06-16 00:29:39.290 +07:00 [INF] HTTP GET /swagger/swagger-ui.css responded 200 in 25ms. User=null
+2026-06-16 00:29:39.290 +07:00 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 18ms. User=null
+2026-06-16 00:29:39.321 +07:00 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 51ms. User=null
+2026-06-16 00:29:39.789 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 3ms. User=null
+2026-06-16 00:29:39.838 +07:00 [INF] HTTP GET /swagger/favicon-32x32.png responded 200 in 0ms. User=null
+2026-06-16 00:33:35.938 +07:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
+2026-06-16 00:34:52.274 +07:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
+2026-06-16 00:36:36.764 +07:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
+2026-06-16 00:36:37.262 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 170ms. User=null
+2026-06-16 00:36:37.571 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 138ms. User=null

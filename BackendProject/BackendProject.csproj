@@ -7,7 +7,9 @@
 
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <IsPackable>false</IsPackable>
   </PropertyGroup>
+
 
   <ItemGroup>
     <!-- JWT, Auth -->
