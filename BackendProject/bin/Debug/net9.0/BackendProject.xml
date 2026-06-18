@@ -4,5 +4,29 @@
         <name>BackendProject</name>
     </assembly>
     <members>
+        <member name="T:BackendProject.Migrations.FixRolePermissionKey_Final">
+            <inheritdoc />
+        </member>
+        <member name="M:BackendProject.Migrations.FixRolePermissionKey_Final.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:BackendProject.Migrations.FixRolePermissionKey_Final.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:BackendProject.Migrations.FixRolePermissionKey_Final.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:BackendProject.Migrations.FixRolePermissionKey3">
+            <inheritdoc />
+        </member>
+        <member name="M:BackendProject.Migrations.FixRolePermissionKey3.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:BackendProject.Migrations.FixRolePermissionKey3.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:BackendProject.Migrations.FixRolePermissionKey3.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
     </members>
 </doc>

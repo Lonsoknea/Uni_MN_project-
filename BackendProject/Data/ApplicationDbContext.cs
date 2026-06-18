@@ -19,11 +19,21 @@ public class ApplicationDbContext : DbContext
         modelBuilder.ApplyConfigurationsFromAssembly(typeof(ApplicationDbContext).Assembly);
 
         // Many-to-many mapping for Roles <-> Permissions and Users <-> Roles.
-        // Configurations for junction tables are provided via IEntityTypeConfiguration.
-        modelBuilder.Entity<UserRole>().ToTable("UserRoles");
-        modelBuilder.Entity<RolePermission>().ToTable("RolePermissions");
+        // Junction tables use composite keys (UserId+RoleId, RoleId+PermissionId).
+        modelBuilder.Entity<UserRole>(entity =>
+        {
+            entity.ToTable("UserRoles");
+            entity.HasKey(x => new { x.UserId, x.RoleId });
+        });
+
+        modelBuilder.Entity<RolePermission>(entity =>
+        {
+            entity.ToTable("RolePermissions");
+            entity.HasKey(x => new { x.RoleId, x.PermissionId });
+        });
 
         base.OnModelCreating(modelBuilder);
+
     }
 }
 

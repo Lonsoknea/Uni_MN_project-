@@ -183,3 +183,4 @@ System.IO.IOException: Failed to bind to address https://127.0.0.1:5001: address
 2026-06-16 00:36:36.764 +07:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
 2026-06-16 00:36:37.262 +07:00 [INF] HTTP GET /swagger/index.html responded 200 in 170ms. User=null
 2026-06-16 00:36:37.571 +07:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 138ms. User=null
+2026-06-16 09:41:43.313 +07:00 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
